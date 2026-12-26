@@ -37,8 +37,8 @@ Systems & Performance developer. Focused on low-overhead Windows utilities, memo
 ### Connect
 
 <p align="left">
-  <a href="https://t.me/lookbrute">
-    <img src="https://img.shields.io/badge/Telegram-@lookbrute-161b22?style=flat-square&logo=telegram&logoColor=2CA5E0" alt="Telegram" height="26" />
+  <a href="https://t.me/dontsaymehello">
+    <img src="https://img.shields.io/badge/Telegram-@dontsaymehello-161b22?style=flat-square&logo=telegram&logoColor=2CA5E0" alt="Telegram" height="26" />
   </a>
   &nbsp;
   <img src="https://img.shields.io/badge/Discord-h.bhc-161b22?style=flat-square&logo=discord&logoColor=5865F2" alt="Discord" height="26" />
